@@ -1,0 +1,1 @@
+This page will document the EXTN protocol that KISSet and DistriBBS uses to negotiate extended features such as compression
